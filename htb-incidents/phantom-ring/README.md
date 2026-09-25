@@ -4,7 +4,8 @@
 </p>
 # PhantomRing Security Incident Report
 
-> **Category:** Very Easy  
+> **Scenario source:** Hack The Box Sherlock — simulated investigation<br>
+> **Scenario difficulty:** Very Easy<br>
 > **Discipline:** Malware Analysis — Static Analysis  
 > **Primary artifact:** Linux ELF binary `agent`  
 > **Report date:** 2026-08-01

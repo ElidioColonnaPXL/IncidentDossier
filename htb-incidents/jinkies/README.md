@@ -4,7 +4,8 @@
 
 # Jinkies Security Incident Report
 
-> **Category:** Medium  
+> **Scenario source:** Hack The Box Sherlock — simulated investigation<br>
+> **Scenario difficulty:** Medium<br>
 > **Discipline:** DFIR — Windows Endpoint Forensics / Data Theft Investigation  
 > **Primary artifacts:** KAPE triage, Windows Registry, `$MFT`, Windows Event Logs / Sysmon, Chrome History, SAM/SYSTEM hives  
 > **Time standard:** UTC for normalized report timestamps
@@ -51,7 +52,7 @@ Post-compromise telemetry shows the attacker issuing `whoami`, enumerating local
 | LiveResponse network data | Host network snapshot | Confirmed listening SMB (`445`) and RDP (`3389`) services |
 | Evidence screenshots | Analyst captures | Visual corroboration of share configuration, authentication, commands, credential exposure, and file access |
 
-> **Evidence note:** `chrome-history-pastes.png` and `attacker-handle-mft.png` were extracted from the supplied Jinkies walkthrough to preserve the browser-history and resident-MFT evidence not present as standalone screenshots in the submitted image set.
+> **Evidence provenance:** `chrome-history-pastes.png` and `attacker-handle-mft.png` are source-provided walkthrough captures, not analyst-generated screenshots. They are retained as clearly identified reference evidence because the underlying Chrome History and resident-`$MFT` artifacts were not included as standalone exports. Conclusions that rely on them are qualified accordingly.
 
 ---
 
@@ -178,7 +179,7 @@ Subsequent browser history includes searches concerning whether browsing history
 
 The browser artifacts do **not** preserve the contents of a paste or otherwise prove exactly what was uploaded; therefore, the exfiltration method is assessed as likely rather than conclusively demonstrated from the endpoint alone.
 
-![Chrome history and timestamp evidence for access to pastes.io.](images/chrome-history-pastes.png)
+![Source-provided reference capture showing Chrome history and timestamp evidence for access to pastes.io.](images/chrome-history-pastes.png)
 
 ### 7. Attacker Handle Recovered from Resident MFT Data
 
@@ -349,14 +350,15 @@ The incident should therefore be treated as a **confirmed valid-account compromi
 | First attacker command was `whoami` | Sysmon/process telemetry; `images/attacker-command-history.png` |
 | Attacker performed account discovery | `net group` and `net users` in process telemetry |
 | Proprietary file opened in VS Code | Sysmon process command line; `images/vscode-file-access.png` |
-| `pastes.io` was accessed at `17:19:35` | Chrome `History`; `images/chrome-history-pastes.png` |
+| `pastes.io` was accessed at `17:19:35` | Chrome `History`; source-provided reference capture `images/chrome-history-pastes.png` |
 | Attacker researched browser-history visibility | Chrome `History` records following the paste-site visit |
 | `learn.txt` was created in Velma's Pictures directory | `$MFT`, entry `78533` |
-| Attacker handle was `pwnmaster12` | Resident MFT file content; `images/attacker-handle-mft.png` |
+| Attacker handle was `pwnmaster12` | Resident MFT file content; source-provided reference capture `images/attacker-handle-mft.png` |
 
 ---
 
-## Annex B — Sherlock Answer Summary
+<details>
+<summary><strong>Annex B — Sherlock answer summary</strong></summary>
 
 | Question | Answer |
 |---|---|
@@ -370,3 +372,5 @@ The incident should therefore be treated as a **confirmed valid-account compromi
 | File opened in VS Code before the browser? | `Version-1.0.1 - TERMINAL LOGIN.py` |
 | Likely exfiltration domain? | `pastes.io` |
 | Attacker handle? | `pwnmaster12` |
+
+</details>

@@ -4,7 +4,8 @@
 
 # RogueOne Security Incident Report
 
-> **Category:** Easy  
+> **Scenario source:** Hack The Box Sherlock — simulated investigation<br>
+> **Scenario difficulty:** Easy<br>
 > **Discipline:** DFIR — Memory Forensics  
 > **Primary artifact:** Windows memory image `20230810.mem`  
 > **Analysis tooling:** Volatility 3  

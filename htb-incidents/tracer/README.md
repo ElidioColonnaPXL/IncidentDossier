@@ -4,7 +4,8 @@
 
 # Tracer Security Incident Report
 
-> **Category:** Very Easy  
+> **Scenario source:** Hack The Box Sherlock — simulated investigation<br>
+> **Scenario difficulty:** Very Easy<br>
 > **Discipline:** DFIR — Windows Artifact & Log Analysis  
 > **Primary artifacts:** Windows Event Logs, Sysmon, Prefetch, and NTFS USN Journal  
 > **Time standard:** UTC

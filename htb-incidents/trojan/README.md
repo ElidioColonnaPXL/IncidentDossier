@@ -4,7 +4,8 @@
 
 # Trojan Security Incident Report
 
-> **Category:** Easy  
+> **Scenario source:** Hack The Box Sherlock — simulated investigation<br>
+> **Scenario difficulty:** Easy<br>
 > **Discipline:** DFIR - Memory, Disk & Network Forensics  
 > **Primary artifacts:** `memory.vmem`, `memory.vmsn`, `disk_artifacts.ad1`, `network.pcapng`  
 > **Time standard:** UTC
@@ -50,6 +51,8 @@ The executable was identified as malicious and masqueraded as **FinalRecovery v3
 | `tempfile.png` | Evidence screenshot | Process command-line and temporary-file references |
 | `virustotaldetails.png` | Evidence screenshot | Threat-intelligence details for the malicious executable |
 | `pukstukphp.png` | Evidence screenshot | HTTP requests to C2 infrastructure including `puk.php` |
+
+> **Evidence provenance:** VirusTotal relationship data and the `FinalRecovery v3.0.7.0325` product identification are source-provided walkthrough enrichment. The memory, disk, Prefetch, and packet-capture evidence independently supports the compromise and payload retrieval; the enrichment is not treated as primary host evidence.
 
 ---
 
@@ -123,7 +126,7 @@ Analysis of the sample and related artifacts indicated that the malware was masq
 FinalRecovery v3.0.7.0325
 ```
 
-Threat-intelligence analysis classified the executable as malicious; the supplied walkthrough recorded **four contacted URLs** as malicious in VirusTotal at the time of analysis.
+The source-provided walkthrough reported **four contacted URLs** as malicious in VirusTotal at the time of analysis. This is external enrichment, not independent evidence that the affected host contacted every related URL.
 
 ![Process-related output showing temporary-file references associated with the malicious executable.](images/tempfile.png)
 
@@ -272,6 +275,6 @@ The evidence confirms a successful malware compromise of `DESKTOP-38NVPD0`. The 
 | First execution was `2023-05-30 02:06:29 UTC` | `RECOVERY_SETUP.EXE-A808CDAB.pf` |
 | Application executed two times | `RECOVERY_SETUP.EXE-A808CDAB.pf` |
 | Second referenced TMP file was `IS-R7RFP.TMP` | `RECOVERY_SETUP.EXE-A808CDAB.pf` |
-| Four contacted URLs were marked malicious at analysis time | VirusTotal relationship data documented in the supplied walkthrough |
+| Four contacted URLs were marked malicious at analysis time | Source-provided VirusTotal relationship enrichment; not primary host evidence |
 | Secondary binary was `puk.php` | `network.pcapng` - HTTP object/requests |
-| Malware masqueraded as `FinalRecovery v3.0.7.0325` | Dynamic/sample analysis documented in the supplied walkthrough |
+| Malware masqueraded as `FinalRecovery v3.0.7.0325` | Source-provided dynamic/sample enrichment; not primary host evidence |

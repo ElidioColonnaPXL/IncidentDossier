@@ -4,7 +4,8 @@
 
 # Recollection Security Incident Report
 
-> **Category:** Easy  
+> **Scenario source:** Hack The Box Sherlock — simulated investigation<br>
+> **Scenario difficulty:** Easy<br>
 > **Discipline:** DFIR — Memory Forensics  
 > **Primary artifact:** Windows physical memory image `recollection.bin`  
 > **Time standard:** UTC

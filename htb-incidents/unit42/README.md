@@ -4,7 +4,8 @@
 
 # Unit42 Security Incident Report
 
-> **Category:** Very Easy  
+> **Scenario source:** Hack The Box Sherlock — simulated investigation<br>
+> **Scenario difficulty:** Very Easy<br>
 > **Discipline:** DFIR — Windows Sysmon Analysis  
 > **Primary artifact:** `Microsoft-Windows-Sysmon-Operational.evtx`  
 > **Time standard:** UTC

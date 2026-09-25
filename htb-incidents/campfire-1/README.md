@@ -4,7 +4,8 @@
 
 # Campfire-1 Security Incident Report
 
-> **Category:** Very Easy  
+> **Scenario source:** Hack The Box Sherlock — simulated investigation<br>
+> **Scenario difficulty:** Very Easy<br>
 > **Discipline:** DFIR — Windows Event Log and Prefetch Analysis  
 > **Primary artifacts:** Domain Controller Security log, PowerShell Operational log, and Windows Prefetch  
 > **Time standard:** UTC

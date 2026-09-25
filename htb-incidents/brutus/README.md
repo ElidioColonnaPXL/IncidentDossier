@@ -4,7 +4,8 @@
 
 # Brutus Security Incident Report
 
-> **Category:** Very Easy  
+> **Scenario source:** Hack The Box Sherlock — simulated investigation<br>
+> **Scenario difficulty:** Very Easy<br>
 > **Discipline:** DFIR — Log Analysis  
 > **Primary artifacts:** Linux `auth.log` and `wtmp`  
 > **Time standard:** UTC

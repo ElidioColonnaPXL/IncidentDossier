@@ -5,7 +5,8 @@
 # LogJammer Security Incident Report
 
 
-> **Category:**  Easy  
+> **Scenario source:** Hack The Box Sherlock — simulated investigation<br>
+> **Scenario difficulty:** Easy<br>
 > **Discipline:** DFIR — Windows Event Log Analysis  
 > **Primary artifacts:** Windows Security, PowerShell Operational, Windows Defender Operational, System, and Windows Firewall event logs  
 > **Time standard:** UTC

@@ -4,7 +4,8 @@
 
 # ReliableThreat Security Incident Report
 
-> **Category:** Medium  
+> **Scenario source:** Hack The Box Sherlock — simulated investigation<br>
+> **Scenario difficulty:** Medium<br>
 > **Discipline:** DFIR — Windows Memory & Disk Analysis  
 > **Primary artifacts:** `memdump.dmp` and `Users.ad1`  
 > **Time standard:** UTC
