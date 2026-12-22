@@ -1,8 +1,9 @@
-<p align="center">
-  <img src="templates/images/dfirdossier.png" alt="DFIR dossierlogo" width="500">
-</p>
-
-# IncidentDossier
+<h1 align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/logo/incidentdossier-logo-title-dark.svg">
+    <img src="assets/logo/incidentdossier-logo-title-light.svg" alt="Incident Dossier" width="480">
+  </picture>
+</h1>
 
 Evidence-led DFIR and SOC case studies developed from hands-on investigations in controlled lab environments. These are educational simulations, not production incidents.
 
